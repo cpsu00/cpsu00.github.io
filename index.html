@@ -226,10 +226,24 @@
     </div>
 
     <div class="pub">
-      <h3>Robo4D: Robot Demonstrations are Free 4D Supervision for VLM and VLA</h3>
-      <div class="authors"><span class="me">Chi-Ping Su</span>, Yuan Wang, Yuan-Fu Yang</div>
-      <div class="meta"><span class="venue wip">In preparation (target: CVPR 2027)</span></div>
-      <p class="note">Turns robot demonstrations into annotation-free 4D VQA supervision, improving Qwen3-VL-2B by 12.5 pp on VLM4D (40.1% → 52.6%) and downstream VLA success by up to 7.6 pp on SimplerEnv-Bridge.</p>
+      <h3>Robo4D: Robot Demonstrations are Free 4D Supervision for VLMs and VLAs</h3>
+      <div class="authors"><span class="me">Chi-Ping Su</span>, Yuan Wang, Chia-Ming Cheng, Yuan-Fu Yang</div>
+      <div class="meta"><span class="venue wip">Under review, 2026</span></div>
+      <p class="note">Turns robot logs into a 228K-question 4D VQA dataset with motion labels, improving Qwen3-VL-2B by 14.9 pp on VLM4D (42.3% → 57.2%) and VLA success by 10.7 pp on SimplerEnv-Bridge (52.1% → 62.8%).</p>
+    </div>
+
+    <div class="pub">
+      <h3>SceneVLA: Toward Spatiotemporal-Aware Vision-Language-Action Models via Scene Flow Distillation</h3>
+      <div class="authors"><span class="me">Chi-Ping Su</span>, Erica Yuerong Ying, AnJui Wang, Yuan Wang, Chia-Ming Cheng, Wen-Chih Peng, Yuan-Fu Yang</div>
+      <div class="meta"><span class="venue wip">Under review, 2026</span></div>
+      <p class="note">Uses two-frame scene flow as a 4D distillation signal for a single-frame VLA, improving GR00T N1.7 on SimplerEnv-Bridge by 5.9 pp (70.8% → 76.7%) with no architecture change or inference overhead.</p>
+    </div>
+
+    <div class="pub">
+      <h3>AdaPD: Adaptive Perceptual Distillation of 4D Perception into Video Language Models</h3>
+      <div class="authors"><span class="me">Chi-Ping Su</span>, Yiwen Liu, Yuan-Fu Yang</div>
+      <div class="meta"><span class="venue wip">Under review, 2026</span></div>
+      <p class="note">Adaptively distills four 4D teacher signals into video language models, improving STI-Bench by up to 3.9 pp across four VLMs.</p>
     </div>
     
     
@@ -267,7 +281,7 @@
       </div>
       <p>Project: <em>Toward Scalable Precision Embodied AI: From Spatial Perception to Spatiotemporal VLA for Edge Intelligence</em>.
       I work on two fronts: improving the spatiotemporal understanding of VLMs and VLAs, which led to <em>Robo4D</em> (see Publications),
-      and running VLA inference on MediaTek's on-device NPU, an ongoing effort toward deploying robot policies at the edge. I also mentor two master's students on the project.</p>
+      and deploying GR00T and π0 on a MediaTek engineering phone's NPU (Dimensity 9600 Pro) via NeuroPilot and OpenVINO, toward running robot policies at the edge. I also mentor two master's students on the project.</p>
     </div>
 
     <div class="exp exp-row" id="openarm">
@@ -279,7 +293,7 @@
           </div>
         </div>
         <p>Project: <em>Generative AI for Cross-Domain Robot Applications</em>, on bimanual manipulation for logistics automation. Deployed an end-to-end VLA system on the OpenArm v2 bimanual robot for autonomous sorting,
-        reaching 83% success on standard tasks and 65% on unseen objects in real-world trials. I also mentor one master's student.</p>
+        reaching 83% success on standard tasks and 65% on unseen objects in real-world trials. Developed <em>SceneVLA</em> (see Publications) with real-robot experiments on OpenArm v2 and Mobile ALOHA, and am integrating the Wuji Hand 2.0 dexterous hand with teleoperation and simulation. I also mentor one master's student.</p>
       </div>
         <video class="exp-portrait-video" src="assets/openarm.mp4" autoplay loop muted playsinline aria-label="OpenArm v2 bimanual robot sorting objects into a bin"></video>
     </div>
@@ -312,6 +326,11 @@
 
   <section id="education" aria-label="Education" style="margin-bottom: 80px">
     <h2>Education</h2>
+
+    <div class="exp">
+      <h3>Ph.D. in Computer Science and Information Engineering (admitted) &middot; <span class="org">National Taiwan University</span></h3>
+      <div class="meta">Fall 2027 &middot; Taipei, Taiwan</div>
+    </div>
 
     <div class="exp">
       <h3>M.B.A., Institute of Management of Technology &middot; <span class="org">National Yang Ming Chiao Tung University</span></h3>
